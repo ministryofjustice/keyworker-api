@@ -54,6 +54,7 @@ jobs:
       gradle-command: 'BUILD_NUMBER=${{ needs.app_version.outputs.version}} ./gradlew assemble check'
       upload-build-artifacts: ${{ github.ref == 'refs/heads/main' }}
       java-version: "25"
+      test-report-continue-on-error: true
     needs:
       - app_version
   build:
@@ -81,7 +82,10 @@ jobs:
       database_schema: 'public'
       database_user: 'admin'
       database_password: 'admin_password'
+      publish: ${{ github.ref == 'refs/heads/main' }}
     secrets: inherit
+    permissions:
+      contents: write
   deploy_dev:
     name: Deploy to the dev environment
     concurrency:
