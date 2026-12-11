@@ -73,14 +73,14 @@
 <text text-anchor="start" x="127.5219" y="-746.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">[table]</text>
 <polygon fill="none" stroke="#000000" points="22,-719.7 22,-738.7 162,-738.7 162,-719.7 22,-719.7"/>
 <text text-anchor="start" x="25" y="-725.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="22,-700.7 22,-719.7 81,-719.7 81,-700.7 22,-700.7"/>
-<polygon fill="none" stroke="#000000" points="22,-700.7 22,-719.7 81,-719.7 81,-700.7 22,-700.7"/>
+<polygon fill="#ffffff" stroke="transparent" points="22,-700.7 22,-719.7 65,-719.7 65,-700.7 22,-700.7"/>
+<polygon fill="none" stroke="#000000" points="22,-700.7 22,-719.7 65,-719.7 65,-700.7 22,-700.7"/>
 <text text-anchor="start" x="25" y="-706.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="81,-700.7 81,-719.7 117,-719.7 117,-700.7 81,-700.7"/>
-<polygon fill="none" stroke="#000000" points="81,-700.7 81,-719.7 117,-719.7 117,-700.7 81,-700.7"/>
-<text text-anchor="start" x="107.8862" y="-706.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="117,-700.7 117,-719.7 162,-719.7 162,-700.7 117,-700.7"/>
-<polygon fill="none" stroke="#000000" points="117,-700.7 117,-719.7 162,-719.7 162,-700.7 117,-700.7"/>
+<polygon fill="#ffffff" stroke="transparent" points="65,-700.7 65,-719.7 125,-719.7 125,-700.7 65,-700.7"/>
+<polygon fill="none" stroke="#000000" points="65,-700.7 65,-719.7 125,-719.7 125,-700.7 65,-700.7"/>
+<text text-anchor="start" x="83.4956" y="-706.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">60 rows</text>
+<polygon fill="#ffffff" stroke="transparent" points="125,-700.7 125,-719.7 162,-719.7 162,-700.7 125,-700.7"/>
+<polygon fill="none" stroke="#000000" points="125,-700.7 125,-719.7 162,-719.7 162,-700.7 125,-700.7"/>
 <text text-anchor="start" x="143.4053" y="-706.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">5 &gt;</text>
 </a>
 </g>
@@ -141,31 +141,31 @@
 <g id="node4" class="node">
 <title>prison</title>
 <g id="a_node4"><a xlink:href="../../tables/prison.html" xlink:title="prison" target="_top">
-<polygon fill="#ffffff" stroke="transparent" points="51.5,-1068.2 51.5,-1129.2 132.5,-1129.2 132.5,-1068.2 51.5,-1068.2"/>
-<polygon fill="#f5f5f5" stroke="transparent" points="52,-1105.7 52,-1128.7 133,-1128.7 133,-1105.7 52,-1105.7"/>
-<polygon fill="none" stroke="#000000" points="52,-1105.7 52,-1128.7 133,-1128.7 133,-1105.7 52,-1105.7"/>
-<text text-anchor="start" x="57" y="-1114.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00" fill="#000000">prison</text>
-<text text-anchor="start" x="98.5219" y="-1113.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">[table]</text>
-<polygon fill="none" stroke="#000000" points="52,-1086.7 52,-1105.7 133,-1105.7 133,-1086.7 52,-1086.7"/>
-<text text-anchor="start" x="55" y="-1092.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="52,-1067.7 52,-1086.7 82,-1086.7 82,-1067.7 52,-1067.7"/>
-<polygon fill="none" stroke="#000000" points="52,-1067.7 52,-1086.7 82,-1086.7 82,-1067.7 52,-1067.7"/>
-<text text-anchor="start" x="55" y="-1073.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="82,-1067.7 82,-1086.7 103,-1086.7 103,-1067.7 82,-1067.7"/>
-<polygon fill="none" stroke="#000000" points="82,-1067.7 82,-1086.7 103,-1086.7 103,-1067.7 82,-1067.7"/>
-<text text-anchor="start" x="93.8862" y="-1073.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="103,-1067.7 103,-1086.7 133,-1086.7 133,-1067.7 103,-1067.7"/>
-<polygon fill="none" stroke="#000000" points="103,-1067.7 103,-1086.7 133,-1086.7 133,-1067.7 103,-1067.7"/>
-<text text-anchor="start" x="114.4053" y="-1073.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">3 &gt;</text>
+<polygon fill="#ffffff" stroke="transparent" points="50.5,-1068.2 50.5,-1129.2 133.5,-1129.2 133.5,-1068.2 50.5,-1068.2"/>
+<polygon fill="#f5f5f5" stroke="transparent" points="51,-1105.7 51,-1128.7 134,-1128.7 134,-1105.7 51,-1105.7"/>
+<polygon fill="none" stroke="#000000" points="51,-1105.7 51,-1128.7 134,-1128.7 134,-1105.7 51,-1105.7"/>
+<text text-anchor="start" x="56" y="-1114.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00" fill="#000000">prison</text>
+<text text-anchor="start" x="99.0437" y="-1113.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">[table]</text>
+<polygon fill="none" stroke="#000000" points="51,-1086.7 51,-1105.7 134,-1105.7 134,-1086.7 51,-1086.7"/>
+<text text-anchor="start" x="54" y="-1092.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">...</text>
+<polygon fill="#ffffff" stroke="transparent" points="51,-1067.7 51,-1086.7 63,-1086.7 63,-1067.7 51,-1067.7"/>
+<polygon fill="none" stroke="#000000" points="51,-1067.7 51,-1086.7 63,-1086.7 63,-1067.7 51,-1067.7"/>
+<text text-anchor="start" x="53.9431" y="-1073.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="63,-1067.7 63,-1086.7 113,-1086.7 113,-1067.7 63,-1067.7"/>
+<polygon fill="none" stroke="#000000" points="63,-1067.7 63,-1086.7 113,-1086.7 113,-1067.7 63,-1067.7"/>
+<text text-anchor="start" x="65.6904" y="-1073.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">172 rows</text>
+<polygon fill="#ffffff" stroke="transparent" points="113,-1067.7 113,-1086.7 134,-1086.7 134,-1067.7 113,-1067.7"/>
+<polygon fill="none" stroke="#000000" points="113,-1067.7 113,-1086.7 134,-1086.7 134,-1067.7 113,-1067.7"/>
+<text text-anchor="start" x="115.7027" y="-1073.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">3 &gt;</text>
 </a>
 </g>
 </g>
 <!-- allocation&#45;&gt;prison -->
 <g id="edge4" class="edge">
 <title>allocation:w&#45;&gt;prison:e</title>
-<path fill="none" stroke="#000000" d="M279.5547,-1221.5238C204.9114,-1208.7207 218.9761,-1095.7 133,-1095.7"/>
-<polygon fill="#000000" stroke="#000000" points="286.0264,-1222.0507 293.7078,-1226.2881 290.0132,-1222.3754 294,-1222.7 294,-1222.7 294,-1222.7 290.0132,-1222.3754 294.2922,-1219.1119 286.0264,-1222.0507 286.0264,-1222.0507"/>
-<ellipse fill="none" stroke="#000000" cx="282.8369" cy="-1221.791" rx="3.2" ry="3.2"/>
+<path fill="none" stroke="#000000" d="M279.6135,-1221.5238C205.2944,-1208.7207 219.6473,-1095.7 134,-1095.7"/>
+<polygon fill="#000000" stroke="#000000" points="286.0266,-1222.0481 293.7066,-1226.288 290.0133,-1222.374 294,-1222.7 294,-1222.7 294,-1222.7 290.0133,-1222.374 294.2934,-1219.112 286.0266,-1222.0481 286.0266,-1222.0481"/>
+<ellipse fill="none" stroke="#000000" cx="282.8372" cy="-1221.7873" rx="3.2" ry="3.2"/>
 </g>
 <!-- prison_configuration -->
 <g id="node5" class="node">
@@ -241,9 +241,9 @@
 <!-- prison_statistic&#45;&gt;prison -->
 <g id="edge7" class="edge">
 <title>prison_statistic:w&#45;&gt;prison:e</title>
-<path fill="none" stroke="#000000" d="M287.3694,-982.7266C263.4089,-988.7875 238.3899,-997.4225 217,-1009.7 170.6613,-1036.2977 186.4295,-1095.7 133,-1095.7"/>
-<polygon fill="#000000" stroke="#000000" points="293.9241,-981.1889 302.5349,-982.8666 297.8184,-980.2753 301.7127,-979.3618 301.7127,-979.3618 301.7127,-979.3618 297.8184,-980.2753 300.8905,-975.8569 293.9241,-981.1889 293.9241,-981.1889"/>
-<ellipse fill="none" stroke="#000000" cx="290.8087" cy="-981.9198" rx="3.2" ry="3.2"/>
+<path fill="none" stroke="#000000" d="M287.3195,-982.64C263.3594,-988.7016 238.3531,-997.3586 217,-1009.7 171.0091,-1036.2813 187.1199,-1095.7 134,-1095.7"/>
+<polygon fill="#000000" stroke="#000000" points="293.8751,-981.1032 302.4857,-982.7822 297.7696,-980.1902 301.664,-979.2772 301.664,-979.2772 301.664,-979.2772 297.7696,-980.1902 300.8423,-975.7722 293.8751,-981.1032 293.8751,-981.1032"/>
+<ellipse fill="none" stroke="#000000" cx="290.7596" cy="-981.8336" rx="3.2" ry="3.2"/>
 </g>
 <!-- prisoner_statistic -->
 <g id="node7" class="node">
@@ -438,14 +438,14 @@
 <text text-anchor="start" x="317" y="-598.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">policy_code</text>
 <polygon fill="none" stroke="#000000" points="288,-572.7 288,-591.7 474,-591.7 474,-572.7 288,-572.7"/>
 <text text-anchor="start" x="291" y="-578.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="288,-553.7 288,-572.7 379,-572.7 379,-553.7 288,-553.7"/>
-<polygon fill="none" stroke="#000000" points="288,-553.7 288,-572.7 379,-572.7 379,-553.7 288,-553.7"/>
+<polygon fill="#ffffff" stroke="transparent" points="288,-553.7 288,-572.7 363,-572.7 363,-553.7 288,-553.7"/>
+<polygon fill="none" stroke="#000000" points="288,-553.7 288,-572.7 363,-572.7 363,-553.7 288,-553.7"/>
 <text text-anchor="start" x="291" y="-559.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">&lt; 2</text>
-<polygon fill="#ffffff" stroke="transparent" points="379,-553.7 379,-572.7 426,-572.7 426,-553.7 379,-553.7"/>
-<polygon fill="none" stroke="#000000" points="379,-553.7 379,-572.7 426,-572.7 426,-553.7 379,-553.7"/>
-<text text-anchor="start" x="416.8862" y="-559.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="426,-553.7 426,-572.7 474,-572.7 474,-553.7 426,-553.7"/>
-<polygon fill="none" stroke="#000000" points="426,-553.7 426,-572.7 474,-572.7 474,-553.7 426,-553.7"/>
+<polygon fill="#ffffff" stroke="transparent" points="363,-553.7 363,-572.7 434,-572.7 434,-553.7 363,-553.7"/>
+<polygon fill="none" stroke="#000000" points="363,-553.7 363,-572.7 434,-572.7 434,-553.7 363,-553.7"/>
+<text text-anchor="start" x="392.4956" y="-559.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000">84 rows</text>
+<polygon fill="#ffffff" stroke="transparent" points="434,-553.7 434,-572.7 474,-572.7 474,-553.7 434,-553.7"/>
+<polygon fill="none" stroke="#000000" points="434,-553.7 434,-572.7 474,-572.7 474,-553.7 434,-553.7"/>
 <text text-anchor="start" x="464.8862" y="-559.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#000000"> &#160;</text>
 </a>
 </g>
